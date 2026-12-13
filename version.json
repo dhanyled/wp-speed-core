@@ -1,12 +1,12 @@
 {
   "name": "WP Speed Core",
   "slug": "wp-speed-core",
-  "version": "1.7.0",
-  "download_url": "https://github.com/dhanyled/wp-speed-core/releases/download/v1.7.0/wp-speed-core.zip",
+  "version": "2.0.0",
+  "download_url": "https://github.com/dhanyled/wp-speed-core/releases/download/v2.0.0/wp-speed-core.zip",
   "requires": "6.2",
-  "tested": "6.8",
-  "requires_php": "8.0",
-  "published_at": "2026-10-12 21:25:00",
+  "tested": "7.2",
+  "requires_php": "8.2",
+  "published_at": "2026-12-14 04:15:00",
   "url": "https://github.com/dhanyled/wp-speed-core/releases",
-  "changelog": "v1.7.0:\n- HelpGent & Conversational UI Safe-Mounting: protect wp-components (script + stylesheet) from Gutenberg bloat strip when HelpGent or HelpGentPro is active, restoring floating video chat bubble across all pages.\n- Companion Inline Script Delay Synchronization: auto-queue wp-i18n-js-after, wp-api-fetch-js-after, moment-js-after, lodash-js-after, wp-date-js-after, wp-data-js-after as text/wpsc-queued to eliminate ReferenceError in browser console.\n- 100% PageSpeed Audit Parity: Mobile 93 GREEN (FCP 2.4s, LCP 2.7s, TBT 60ms) and Desktop 98 GREEN maintained with all interactive widgets fully operational."
+  "changelog": "v2.0.0:\n- WordPress 7.2 & PHP 8.2–8.5 Compatibility: updated Tested up to 7.2 and minimum Requires PHP 8.2 (dropping EOL PHP 8.0/8.1).\n- PHP 8.2–8.5 & Security Audit: verified zero deprecated PHP 8.2–8.5 functions, zero implicit nullable parameters (PHP 8.4), and clean REST/security posture."
 }

@@ -2,6 +2,18 @@
 
 Semua perubahan, penambahan fitur, dan perbaikan pada plugin **WP Speed Core** dicatat secara komprehensif di dalam dokumen ini.
 
+## [2.0.0] - 2026-12-14
+
+### 🛡️ WordPress 7.2 & PHP 8.2–8.5 Compatibility Update
+- **Metadata Kompatibilitas Terbaru**:
+  - Memperbarui `Tested up to` menjadi **WordPress 7.2** dan menaikkan `Requires PHP` menjadi **8.2** (menghentikan dukungan PHP 8.0/8.1 yang sudah *End of Life*).
+  - Memperbarui `WPSC_VERSION`, `version.json`, dan `download_url` ke rilis `v1.7.1`.
+- **Audit Kode PHP 8.2–8.5 & Keamanan**:
+  - Memverifikasi seluruh 32 file di `includes/` bebas dari fungsi *deprecated* PHP 8.2–8.5, bebas dari *implicit nullable parameters* (PHP 8.4), serta bebas dari fungsi berbahaya (`unserialize`, `eval`, `shell_exec`).
+  - Memverifikasi *Query Parameter Normalizer* di `HTMLCacheEngine` sudah mencakup parameter tracking modern (`srsltid`, `gbraid`, `wbraid`, `gad_source`, `dclid`).
+
+---
+
 ## [1.7.0] - 2026-10-12
 
 ### 🚀 HelpGent & Conversational UI Preservation, Inline Script Synchronization & Multi-Page Parity
