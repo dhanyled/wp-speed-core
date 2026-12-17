@@ -1,12 +1,12 @@
 {
   "name": "WP Speed Core",
   "slug": "wp-speed-core",
-  "version": "2.0.0",
-  "download_url": "https://github.com/dhanyled/wp-speed-core/releases/download/v2.0.0/wp-speed-core.zip",
+  "version": "2.1.0",
+  "download_url": "https://github.com/dhanyled/wp-speed-core/releases/download/v2.1.0/wp-speed-core.zip",
   "requires": "6.2",
   "tested": "7.2",
   "requires_php": "8.2",
-  "published_at": "2026-12-14 04:15:00",
+  "published_at": "2026-12-17 14:12:00",
   "url": "https://github.com/dhanyled/wp-speed-core/releases",
-  "changelog": "v2.0.0:\n- WordPress 7.2 & PHP 8.2–8.5 Compatibility: updated Tested up to 7.2 and minimum Requires PHP 8.2 (dropping EOL PHP 8.0/8.1).\n- PHP 8.2–8.5 & Security Audit: verified zero deprecated PHP 8.2–8.5 functions, zero implicit nullable parameters (PHP 8.4), and clean REST/security posture."
+  "changelog": "v2.1.0:\n- Cloudflare 103 Early Hints: added HTTP Link preconnect headers via FontController::send_early_hints() for faster font/TLS handshake.\n- Enhanced Font Resource Hints: added crossorigin preconnect for fonts.gstatic.com alongside dns-prefetch."
 }

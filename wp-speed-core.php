@@ -3,7 +3,7 @@
  * Plugin Name:       WP Speed Core
  * Plugin URI:        https://github.com/dhanyled/wp-speed-core
  * Description:       All-in-one WordPress performance engine with AI Model Context Protocol (MCP), Adaptive Auto-Tuning, Tracking Conflict Inspector, Overlap Arbiter, Disk HTML Cache, INP-safe script delay, auto-LCP priority, Speculation Rules prerender, Contextual Asset Unloader, and DB housekeeping.
- * Version:           2.0.0
+ * Version:           2.1.0
  * Requires at least: 6.2
  * Tested up to:      7.2
  * Requires PHP:      8.2
@@ -25,7 +25,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('WPSC_VERSION', '2.0.0');
+define('WPSC_VERSION', '2.1.0');
 define('WPSC_FILE', __FILE__);
 define('WPSC_PATH', plugin_dir_path(__FILE__));
 define('WPSC_URL', plugin_dir_url(__FILE__));

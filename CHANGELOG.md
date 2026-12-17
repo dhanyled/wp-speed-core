@@ -2,6 +2,16 @@
 
 Semua perubahan, penambahan fitur, dan perbaikan pada plugin **WP Speed Core** dicatat secara komprehensif di dalam dokumen ini.
 
+## [2.1.0] - 2026-12-17
+
+### ⚡ Cloudflare Early Hints & Font Preconnect Optimization
+- **Cloudflare 103 Early Hints (`Link` Headers)**:
+  - Menambahkan `FontController::send_early_hints()` pada hook `send_headers` untuk mengirim header HTTP `Link: <https://fonts.gstatic.com>; rel=preconnect; crossorigin` dan `<https://fonts.googleapis.com>; rel=preconnect` agar Cloudflare dapat memicu *103 Early Hints* sebelum HTML selesai dirender.
+- **Enhanced Font Resource Hints**:
+  - Menambahkan `preconnect` (`crossorigin="anonymous"`) untuk `https://fonts.gstatic.com` di `wp_resource_hints` melengkapi `dns-prefetch` yang sudah ada.
+
+---
+
 ## [2.0.0] - 2026-12-14
 
 ### 🛡️ WordPress 7.2 & PHP 8.2–8.5 Compatibility Update
